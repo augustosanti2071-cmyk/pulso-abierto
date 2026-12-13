@@ -87,3 +87,10 @@ Aplicación web desarrollada con React, TypeScript y Vite para consultar criptom
 1. Instalar dependencias:
    ```bash
    npm install
+   ## Verificación final
+
+- **Pruebas ejecutadas:** pruebas automatizadas con Vitest (`npx vitest run`) y revisión funcional de vistas, favoritos y rutas.
+- **Build generado correctamente:** compilación de producción verificada con Vite (`npm run build` generando `dist/` sin errores).
+- **Preview comprobado:** aplicación verificada en vista previa/navegación de rutas y recarga sin errores.
+- **Despliegue realizado:** publicado en Vercel en `https://pulso-abierto-henna.vercel.app/` desde el repositorio `https://github.com/augustosanti2071-cmyk/pulso-abierto`.
+- **Fecha de verificación:** 13 de diciembre de 2026.
