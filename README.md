@@ -73,3 +73,17 @@ export default defineConfig([
 ])
 
 ```
+# Pulso Abierto
+
+Aplicación web desarrollada con React, TypeScript y Vite para consultar criptomonedas, gestionar favoritos con Zustand y navegar entre vistas con React Router.
+
+## Enlaces del proyecto
+
+- **Sitio en producción (Vercel):** https://pulso-abierto-henna.vercel.app/
+- **Repositorio (GitHub):** https://github.com/augustosanti2071-cmyk/pulso-abierto
+
+## Ejecución local
+
+1. Instalar dependencias:
+   ```bash
+   npm install
